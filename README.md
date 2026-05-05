@@ -1,4 +1,4 @@
-Welcome to my Final Fantasy 7 guide! 
+Welcome to my project enshrining AbsoluteSteves Final Fantasy 7 guide! 
 
 I built this app in order to practice my Python and Pytest skills while making a shrine to AbsoluteSteve and his ultimate Final Fantasy 7 guide.
 
